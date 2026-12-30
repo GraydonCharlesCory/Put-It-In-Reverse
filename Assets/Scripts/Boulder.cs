@@ -22,7 +22,7 @@ public class Boulder : MonoBehaviour
         
     }
     
-    public void Activatite()
+    public void Activate()
     {
         active = true;
         body.gravityScale = 1;

@@ -50,9 +50,16 @@ public class PlayerMovement : MonoBehaviour
         anim = GetComponent<Animator>();
     }
 
+    void Update()
+    {
+        if(Keyboard.current.qKey.wasPressedThisFrame) Debug.Log("Q");
+        if(Keyboard.current.eKey.wasPressedThisFrame) Debug.Log("E");
+
+    }
     // Update is called once per frame
     void FixedUpdate()
     {
+        
         if (stuckInNet)
         {
             if (netStruggleCounter > 50)
