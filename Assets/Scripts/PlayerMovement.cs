@@ -5,6 +5,7 @@ using UnityEngine.Events;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
+public enum Item {rope, net, other}
 enum AirState {grounded, jumping, falling, wallClung, ropeClimbingUp, ropeClimbingDown, ropeClung, farFalling}
 
 public class PlayerMovement : MonoBehaviour
@@ -12,7 +13,10 @@ public class PlayerMovement : MonoBehaviour
     public float acceleration;
     public float maxSpeed;
     public float jumpStrength;
+    
+    public Inventory inventory;
     public GameObject ropePrefab;
+    public GameObject netPrefab;
     private Rigidbody2D body;
     private PlayerInput input;
     private BoxCollider2D collider;
@@ -40,6 +44,8 @@ public class PlayerMovement : MonoBehaviour
     public float maxFall;
     private float fallPeak;
 
+    private Item selectedItem;
+    private float selectedItemDeployTime;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -48,14 +54,27 @@ public class PlayerMovement : MonoBehaviour
         body = GetComponent<Rigidbody2D>();
         input = GetComponent<PlayerInput>();
         anim = GetComponent<Animator>();
+
+        selectedItem = inventory.GetSelectedItem();
+        selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
     }
 
     void Update()
     {
-        if(Keyboard.current.qKey.wasPressedThisFrame) Debug.Log("Q");
-        if(Keyboard.current.eKey.wasPressedThisFrame) Debug.Log("E");
-
+        if(Keyboard.current.qKey.wasPressedThisFrame) {
+            inventory.DecrementSelectedSlot();
+            selectedItem = inventory.GetSelectedItem();
+            selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
+            // Debug.Log(selectedItem);
+        }
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            inventory.IncrementSelectedSlot();
+            selectedItem = inventory.GetSelectedItem();
+            selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
+        } 
     }
+
     // Update is called once per frame
     void FixedUpdate()
     {
@@ -132,10 +151,20 @@ public class PlayerMovement : MonoBehaviour
         {
             other.GetComponent<Treasure>().Collect();
         }
-        if(other.tag == "Net")
+        if(other.tag == "Net" && !stuckInNet)
         {
             Destroy(other.gameObject);
             stuckInNet = true;
+            anim.SetBool("stuckInNet", true);
+        }
+    }
+
+    void OnTriggerStay2D(Collider2D other)
+    {
+        if(other.tag == "Net" && !stuckInNet)
+        {
+            stuckInNet = true;
+            Destroy(other.gameObject);
             anim.SetBool("stuckInNet", true);
         }
     }
@@ -161,17 +190,56 @@ public class PlayerMovement : MonoBehaviour
             workTimer = 0;
         }
 
-        if (workTimer > 1)
+        if (workTimer > selectedItemDeployTime)
         {
-            float ropeX = transform.position.x + transform.localScale.x/spriteScale;
-            float ropeY = transform.position.y + 1;
-
-            ropeX = math.round(ropeX - .5f) + .5f;
-            ropeY = math.round(ropeY - .5f) + .5f;
-
-            Instantiate(ropePrefab, new Vector3(ropeX, ropeY, 0.5f), Quaternion.identity);
             workTimer = 0;
+            switch (selectedItem)
+            {
+                case Item.rope:
+                    PlaceRope();
+                    break;
+                case Item.net:
+                    // Debug.Log("placed net");
+                    PlaceNet();
+                    break;
+                case Item.other:
+                    break;
+            }
         }
+    }
+
+    float PlaceRope()
+    {
+        float maxLength = 30;
+        float ropeX = transform.position.x + transform.localScale.x/spriteScale;
+        float ropeY = transform.position.y + 1;
+
+        ropeX = math.round(ropeX - .5f) + .5f;
+        ropeY = math.round(ropeY - .5f) + .5f;
+        GameObject rope = Instantiate(ropePrefab, new Vector3(ropeX, ropeY, 0.5f), Quaternion.identity);
+        rope.GetComponent<RopeSpawn>().SetMaxLength(maxLength);
+        RaycastHit2D lengthCast = Physics2D.Raycast(
+        new Vector2(ropeX, ropeY),
+            Vector2.down,
+            maxLength,
+            LayerMask.GetMask("Ground")
+        );
+        float length;
+        if (lengthCast) length = lengthCast.distance;
+        else length = maxLength;
+        if (length < 3) length = 0;
+        // Debug.Log(length);
+        return length;
+    }
+
+    float PlaceNet()
+    {
+        float netX = transform.position.x + transform.localScale.x/spriteScale;
+        float netY = transform.position.y;
+
+        GameObject net = Instantiate(netPrefab, new Vector3(netX, netY, 0.5f), Quaternion.identity);
+        net.GetComponent<Rigidbody2D>().linearVelocityX = (transform.localScale.x/spriteScale)*1.5f;
+        return 1;
     }
 
     public bool isWorking()

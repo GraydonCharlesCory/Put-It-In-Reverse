@@ -4,6 +4,7 @@ using UnityEngine;
 public class RopeSpawn : MonoBehaviour
 {
     public float length;
+    public float maxLength;
     private BoxCollider2D collider;
     private SpriteRenderer ropeTop;
     private SpriteRenderer ropeBody;
@@ -21,12 +22,12 @@ public class RopeSpawn : MonoBehaviour
         RaycastHit2D lengthCast = Physics2D.Raycast(
             new Vector2(transform.position.x, transform.position.y),
             Vector2.down,
-            30,
+            maxLength,
             mask
         );
 
         if (lengthCast) length = lengthCast.distance;
-        else length = 10;
+        else length = maxLength;
         if (length < 3)
         {
             Destroy(this.gameObject);
@@ -66,6 +67,10 @@ public class RopeSpawn : MonoBehaviour
         ropeBody.size = new Vector2(0.1875f, -1*length);
     }
 
+    public void SetMaxLength(float maxLength)
+    {
+        this.maxLength = maxLength;
+    }
 
     // Update is called once per frame
     void Update()

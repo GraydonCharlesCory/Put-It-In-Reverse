@@ -16,10 +16,8 @@ public class Disappear : MonoBehaviour
 
     public void Activate()
     {
-        int loopCount = 0;
         for (int i = transform.childCount-1; i >=0; i--)
         {
-            loopCount++;
             Debug.Log(transform.GetChild(i).gameObject);
             Destroy(transform.GetChild(i).gameObject); // KILL THE CHILDREN
         } 

@@ -232,6 +232,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RopeSpawn
   length: 22
+  maxLength: 30
 --- !u!1 &7265598247784788165
 GameObject:
   m_ObjectHideFlags: 0

@@ -79,10 +79,21 @@ public class Minotaur : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if(other.tag == "Net")
+        if(other.tag == "Net" && !stuckInNet)
         {
-            Destroy(other.gameObject);
             stuckInNet = true;
+            Destroy(other.gameObject);
+            netTimer = 2;
+            anim.SetBool("stuckInNet", true);
+        }
+    }
+
+    void OnTriggerStay2D(Collider2D other)
+    {
+        if(other.tag == "Net" && !stuckInNet)
+        {
+            stuckInNet = true;
+            Destroy(other.gameObject);
             netTimer = 2;
             anim.SetBool("stuckInNet", true);
         }

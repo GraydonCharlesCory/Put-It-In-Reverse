@@ -84,12 +84,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -227832798762463019, guid: 973d7f0130f971e57a534d68b8f0ee03, type: 3}
+  m_Sprite: {fileID: 4454385445963133037, guid: 06cda57537ae66849a354c7cae90903d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.14, y: 0.13}
+  m_Size: {x: 0.875, y: 0.8125}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -129,17 +129,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0051236153, y: 0.019522548}
+  m_Offset: {x: -0.00035572052, y: 0.27651438}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
     oldSize: {x: 0.875, y: 0.8125}
-    newSize: {x: 0.14, y: 0.13}
+    newSize: {x: 0.875, y: 0.8125}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.37601376, y: 0.039045095}
+  m_Size: {x: 0.62491035, y: 0.4361182}
   m_EdgeRadius: 0
 --- !u!50 &4492685790298925774
 Rigidbody2D:
@@ -207,7 +207,7 @@ PolygonCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
     oldSize: {x: 0.875, y: 0.8125}
-    newSize: {x: 0.14, y: 0.13}
+    newSize: {x: 0.875, y: 0.8125}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
