@@ -1,5 +1,4 @@
 using Unity.Mathematics;
-using Unity.ProjectAuditor.Editor;
 using UnityEngine;
 
 enum SnakeMode {inactive, patrollingLeft, patrollingRight, chasing, charging, attacking, caughtInNet}
@@ -240,11 +239,11 @@ public class Snake : MonoBehaviour
         );
         
         
-        Vector3 playerDirection = (new Vector3(player.position.x, player.position.y + .5f) - transform.position).normalized;
+        // Vector3 playerDirection = (new Vector3(player.position.x, player.position.y + .5f) - transform.position).normalized;
         // Debug.Log(playerDirection);
         playerSightRay = Physics2D.Linecast(
-            new Vector3(transform.position.x, transform.position.y + .5f),
-            new Vector3(player.position.x, player.position.y),
+            new Vector3(transform.position.x, transform.position.y),
+            new Vector3(player.position.x, player.position.y + .5f),
             mask
         );
 
