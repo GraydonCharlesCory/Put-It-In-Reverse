@@ -1,5 +1,6 @@
 using System;
 using Unity.Mathematics;
+using Unity.VisualScripting.ReorderableList.Element_Adder_Menu;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
@@ -14,6 +15,7 @@ public class PlayerMovement : MonoBehaviour
     public float maxSpeed;
     public float jumpStrength;
     
+    public PauseMenu pauseMenu;
     public Inventory inventory;
     public GameObject ropePrefab;
     public GameObject netPrefab;
@@ -72,7 +74,9 @@ public class PlayerMovement : MonoBehaviour
             inventory.IncrementSelectedSlot();
             selectedItem = inventory.GetSelectedItem();
             selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
-        } 
+        }
+
+        if (Keyboard.current.escapeKey.wasPressedThisFrame) pauseMenu.TriggerPause();
     }
 
     // Update is called once per frame
@@ -196,11 +200,11 @@ public class PlayerMovement : MonoBehaviour
             switch (selectedItem)
             {
                 case Item.rope:
-                    PlaceRope();
+                    inventory.RemoveSelectedItemAmount((int)PlaceRope(inventory.GetSelectedItemAmount()));
                     break;
                 case Item.net:
                     // Debug.Log("placed net");
-                    PlaceNet();
+                    if(inventory.GetSelectedItemAmount() >= 1)inventory.RemoveSelectedItemAmount(PlaceNet());
                     break;
                 case Item.other:
                     break;
@@ -208,9 +212,8 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-    float PlaceRope()
+    float PlaceRope(float maxLength)
     {
-        float maxLength = 30;
         float ropeX = transform.position.x + transform.localScale.x/spriteScale;
         float ropeY = transform.position.y + 1;
 
@@ -232,7 +235,7 @@ public class PlayerMovement : MonoBehaviour
         return length;
     }
 
-    float PlaceNet()
+    int PlaceNet()
     {
         float netX = transform.position.x + transform.localScale.x/spriteScale;
         float netY = transform.position.y;

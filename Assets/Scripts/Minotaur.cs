@@ -16,7 +16,9 @@ public class Minotaur : MonoBehaviour
     private float spriteScale = 2;
     private BoxCollider2D collider;
 
+    private RaycastHit2D leftCenterRay;
     private RaycastHit2D bottomCenterRay;
+    private RaycastHit2D rightCenterRay;
     private RaycastHit2D leftUppperRay;
     private RaycastHit2D rightUpperRay;
     private RaycastHit2D leftLowerRay;
@@ -69,7 +71,11 @@ public class Minotaur : MonoBehaviour
 
             Raycasts();            
             // Debug.Log((bool) bottomCenterRay);
-            if (bottomCenterRay && ((math.abs(dy) > math.abs(dx) && dy > 0) || (leftUppperRay || rightUpperRay|| leftLowerRay|| rightLowerRay)))
+            bool belowThreshold = math.abs(dy) > math.abs(dx) && dy > 0;
+            bool blocked = leftUppperRay || rightUpperRay|| leftLowerRay|| rightLowerRay;
+            bool onEdge = !leftCenterRay || !rightCenterRay;
+            bool tryJump =  belowThreshold || blocked || onEdge;
+            if (bottomCenterRay && tryJump)
             {
                 canShortenJump = true;
                 body.linearVelocityY = jumpStrength;
@@ -106,8 +112,22 @@ public class Minotaur : MonoBehaviour
 
         LayerMask mask = LayerMask.GetMask("Ground");
         
+        leftCenterRay = Physics2D.Raycast(
+            new Vector2(transform.position.x - (collider.size.x/2)*math.abs(transform.localScale.x), transform.position.y - .01f),
+            Vector2.down,
+            distance,
+            mask
+        );
+
         bottomCenterRay = Physics2D.Raycast(
             new Vector2(transform.position.x, transform.position.y - .01f),
+            Vector2.down,
+            distance,
+            mask
+        );
+
+        rightCenterRay = Physics2D.Raycast(
+            new Vector2(transform.position.x + (collider.size.x/2)*math.abs(transform.localScale.x), transform.position.y - .01f),
             Vector2.down,
             distance,
             mask

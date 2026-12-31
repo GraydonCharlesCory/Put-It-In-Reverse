@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -17,7 +18,7 @@ public class Inventory : MonoBehaviour
 
         canvasTransform = GetComponentInParent<RectTransform>();
         transform.localPosition = new Vector3(0, canvasTransform.rect.height/2 - slotSize/2 - slotGap);
-        float leftSide = -(slotSize + slotGap)*(transform.childCount/2);
+        float leftSide = -(slotSize + slotGap)*((transform.childCount-1)/2f);
         for (int i = 0; i < transform.childCount; i++)
         {
             // Debug.Log(transform.GetChild(i).gameObject.name);
@@ -58,6 +59,18 @@ public class Inventory : MonoBehaviour
             default:
                 return 1;
         }
+    }
+
+    public int GetSelectedItemAmount()
+    {
+        return int.Parse(transform.GetChild(selectedSlot).GetChild(0).GetComponent<TextMeshProUGUI>().text);
+    }
+
+    public void RemoveSelectedItemAmount(int amount)
+    {
+        transform.GetChild(selectedSlot).GetChild(0).GetComponent<TextMeshProUGUI>().SetText(
+            (int.Parse(transform.GetChild(selectedSlot).GetChild(0).GetComponent<TextMeshProUGUI>().text) - amount).ToString()
+        );
     }
 
     public void IncrementSelectedSlot()
