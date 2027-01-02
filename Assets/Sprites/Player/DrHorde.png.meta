@@ -1,0 +1,813 @@
+fileFormatVersion: 2
+guid: cedeee26501339dc3afeb62bd4b319e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2447994559973400354
+    second: DrHorde_0
+  - first:
+      213: 782172300184819487
+    second: DrHorde_1
+  - first:
+      213: -7638502891387743456
+    second: DrHorde_2
+  - first:
+      213: 3919918569315116344
+    second: DrHorde_3
+  - first:
+      213: 7328894051277730716
+    second: DrHorde_4
+  - first:
+      213: 2347094614814437311
+    second: DrHorde_5
+  - first:
+      213: 1169315711009704406
+    second: DrHorde_6
+  - first:
+      213: 8896749118710806186
+    second: DrHorde_7
+  - first:
+      213: -3963225083413237141
+    second: DrHorde_8
+  - first:
+      213: -1139113006930069536
+    second: DrHorde_9
+  - first:
+      213: -612875297679563182
+    second: DrHorde_10
+  - first:
+      213: 3629968740514936606
+    second: DrHorde_11
+  - first:
+      213: 2307063122319270915
+    second: DrHorde_12
+  - first:
+      213: 2097692831051948423
+    second: DrHorde_13
+  - first:
+      213: -4132332869251208988
+    second: DrHorde_14
+  - first:
+      213: -1094005599511327000
+    second: DrHorde_15
+  - first:
+      213: 6577884209863469803
+    second: DrHorde_16
+  - first:
+      213: -2413423276485965469
+    second: DrHorde_17
+  - first:
+      213: -2271899234921170390
+    second: DrHorde_18
+  - first:
+      213: 9210426248803518046
+    second: DrHorde_19
+  - first:
+      213: -1307782670866229991
+    second: DrHorde_20
+  - first:
+      213: 3967750627390294227
+    second: DrHorde_21
+  - first:
+      213: 1923514019752758707
+    second: DrHorde_22
+  - first:
+      213: -5173983801153369019
+    second: DrHorde_23
+  - first:
+      213: 8173219738319345760
+    second: DrHorde_24
+  - first:
+      213: -6352583205605604198
+    second: DrHorde_25
+  - first:
+      213: 1914069010232193339
+    second: DrHorde_26
+  - first:
+      213: -1865335079425367813
+    second: DrHorde_27
+  - first:
+      213: 7388401248319442858
+    second: DrHorde_28
+  - first:
+      213: 6264964071925496081
+    second: DrHorde_29
+  - first:
+      213: 9068282148559656264
+    second: DrHorde_30
+  - first:
+      213: 370398361257445076
+    second: DrHorde_31
+  - first:
+      213: -1737758906942400020
+    second: DrHorde_32
+  - first:
+      213: -5497186144124169841
+    second: DrHorde_33
+  - first:
+      213: 1621733022238638828
+    second: DrHorde_34
+  - first:
+      213: -3003493170043327818
+    second: DrHorde_35
+  - first:
+      213: 4805668089322936135
+    second: DrHorde_36
+  - first:
+      213: -2579891384309047494
+    second: DrHorde_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DrHorde_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed062b0fae9f60ed0800000000000000
+      internalID: -2447994559973400354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f179aa91095dada00800000000000000
+      internalID: 782172300184819487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0231a0f37169ef590800000000000000
+      internalID: -7638502891387743456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_3
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8352c709b29566630800000000000000
+      internalID: 3919918569315116344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_4
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93f1ea3f4675b560800000000000000
+      internalID: 7328894051277730716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf2f32ed1e829020800000000000000
+      internalID: 2347094614814437311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_6
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 0
+        width: 21
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d94401a17e3a3010800000000000000
+      internalID: 1169315711009704406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1
+        width: 21
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6f68cbf2a977b70800000000000000
+      internalID: 8896749118710806186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_8
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 0
+        width: 22
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b627c32e8cbcff8c0800000000000000
+      internalID: -3963225083413237141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_9
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 0
+        width: 23
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7f7e661ce0130f0800000000000000
+      internalID: -1139113006930069536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_10
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1
+        width: 23
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256a236f921ae77f0800000000000000
+      internalID: -612875297679563182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_11
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 0
+        width: 22
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e173a2c465d306230800000000000000
+      internalID: 3629968740514936606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_12
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 0
+        width: 22
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3046e38bfa5540020800000000000000
+      internalID: 2307063122319270915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_13
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 23
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7812cba04808c1d10800000000000000
+      internalID: 2097692831051948423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_14
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 5
+        width: 30
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e86c92462107a6c0800000000000000
+      internalID: -4132332869251208988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 672
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eec6da14bf41d0f0800000000000000
+      internalID: -1094005599511327000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_17
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 5
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3690560215cc18ed0800000000000000
+      internalID: -2413423276485965469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_19
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 6
+        width: 30
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e560ed5dfd102df70800000000000000
+      internalID: 9210426248803518046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_21
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 4
+        width: 31
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d88eee6c28401730800000000000000
+      internalID: 3967750627390294227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_23
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 2
+        width: 32
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cc0a255215238b0800000000000000
+      internalID: -5173983801153369019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_24
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 3
+        width: 31
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0685cb56c0c1d6170800000000000000
+      internalID: 8173219738319345760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_33
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 31
+        height: 19
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f819747c35216b3b0800000000000000
+      internalID: -5497186144124169841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_16
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 10
+        width: 67
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a75be3bbf758cbc89e60e82e037fe4c
+      internalID: 6577884209863469803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrHorde_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 672
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cb23f953af1be40ac6a2d74b60aa2b
+      internalID: -2271899234921170390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4c439e2faa21ec9c5a412ed49c00d88d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DrHorde_0: -2447994559973400354
+      DrHorde_1: 782172300184819487
+      DrHorde_10: -612875297679563182
+      DrHorde_11: 3629968740514936606
+      DrHorde_12: 2307063122319270915
+      DrHorde_13: 2097692831051948423
+      DrHorde_14: -4132332869251208988
+      DrHorde_15: -1094005599511327000
+      DrHorde_16: 6577884209863469803
+      DrHorde_17: -2413423276485965469
+      DrHorde_18: -2271899234921170390
+      DrHorde_19: 9210426248803518046
+      DrHorde_2: -7638502891387743456
+      DrHorde_20: -1307782670866229991
+      DrHorde_21: 3967750627390294227
+      DrHorde_22: 1923514019752758707
+      DrHorde_23: -5173983801153369019
+      DrHorde_24: 8173219738319345760
+      DrHorde_25: -6352583205605604198
+      DrHorde_26: 1914069010232193339
+      DrHorde_27: -1865335079425367813
+      DrHorde_28: 7388401248319442858
+      DrHorde_29: 6264964071925496081
+      DrHorde_3: 3919918569315116344
+      DrHorde_30: 9068282148559656264
+      DrHorde_31: 370398361257445076
+      DrHorde_32: -1737758906942400020
+      DrHorde_33: -5497186144124169841
+      DrHorde_34: 1621733022238638828
+      DrHorde_35: -3003493170043327818
+      DrHorde_36: 4805668089322936135
+      DrHorde_37: -2579891384309047494
+      DrHorde_4: 7328894051277730716
+      DrHorde_5: 2347094614814437311
+      DrHorde_6: 1169315711009704406
+      DrHorde_7: 8896749118710806186
+      DrHorde_8: -3963225083413237141
+      DrHorde_9: -1139113006930069536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
