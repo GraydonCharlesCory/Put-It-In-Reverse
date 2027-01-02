@@ -115,7 +115,7 @@ public class PlayerMovement : MonoBehaviour
 
         if(airState == AirState.grounded && math.abs(moveVal) > .2f && walkSoundTimer > .2)
         {
-            audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
+            // audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
             walkSoundTimer = 0f;
         }
         else
