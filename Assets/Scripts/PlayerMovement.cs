@@ -22,7 +22,7 @@ public class PlayerMovement : MonoBehaviour
     private PlayerInput input;
     private BoxCollider2D collider;
     private Animator anim;
-    private AudioSource audioSource;
+    // private AudioSource audioSource;
     private float moveVal;
     private bool jumpPressed;
     private bool downPressed;
@@ -56,7 +56,7 @@ public class PlayerMovement : MonoBehaviour
         body = GetComponent<Rigidbody2D>();
         input = GetComponent<PlayerInput>();
         anim = GetComponent<Animator>();
-        audioSource = GetComponent<AudioSource>();
+        // audioSource = GetComponent<AudioSource>();
 
         selectedItem = inventory.GetSelectedItem();
         selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
@@ -355,8 +355,8 @@ public class PlayerMovement : MonoBehaviour
             
             jumpBufferTimer = 0f;
             coyoteTimer = 0f;
-            audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
-            audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
+            // audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
+            // audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
         }
 
         if(jumpWasPressed && !jumpPressed && body.linearVelocityY>0f)
