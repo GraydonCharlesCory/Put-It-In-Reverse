@@ -15,13 +15,14 @@ public class PlayerMovement : MonoBehaviour
     
     public PauseMenu pauseMenu;
     public Inventory inventory;
+    public AudioClip[] walkingSounds;
     public GameObject ropePrefab;
     public GameObject netPrefab;
     private Rigidbody2D body;
     private PlayerInput input;
     private BoxCollider2D collider;
     private Animator anim;
-    
+    private AudioSource audioSource;
     private float moveVal;
     private bool jumpPressed;
     private bool downPressed;
@@ -46,6 +47,7 @@ public class PlayerMovement : MonoBehaviour
 
     private Item selectedItem;
     private float selectedItemDeployTime;
+    private float walkSoundTimer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -54,6 +56,7 @@ public class PlayerMovement : MonoBehaviour
         body = GetComponent<Rigidbody2D>();
         input = GetComponent<PlayerInput>();
         anim = GetComponent<Animator>();
+        audioSource = GetComponent<AudioSource>();
 
         selectedItem = inventory.GetSelectedItem();
         selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
@@ -74,7 +77,7 @@ public class PlayerMovement : MonoBehaviour
             selectedItemDeployTime = inventory.GetSelectedItemDeployTime();
         }
 
-        if (Keyboard.current.escapeKey.wasPressedThisFrame) pauseMenu.TriggerPause();
+        if (Keyboard.current.escapeKey.wasPressedThisFrame || Keyboard.current.tabKey.wasPressedThisFrame) pauseMenu.TriggerPause();
     }
 
     // Update is called once per frame
@@ -85,6 +88,7 @@ public class PlayerMovement : MonoBehaviour
         {
             if (netStruggleCounter > 50)
             {
+                moveVal = 0;
                 netStruggleCounter = 0;
                 stuckInNet = false;
                 anim.SetBool("stuckInNet", false);
@@ -93,7 +97,7 @@ public class PlayerMovement : MonoBehaviour
 
             if(airState == AirState.grounded && math.abs(body.linearVelocityX) < math.abs(moveVal))body.linearVelocityX += moveVal/30;
             if(Math.Abs(body.linearVelocityX) < maxSpeed) body.AddForceX(moveVal);
-            if(moveVal == 0 && airState == AirState.grounded) body.linearVelocityX *= .99f; 
+            if(moveVal == 0 && airState == AirState.grounded) body.linearVelocityX *= .98f; 
             
             // body.linearVelocityX = moveVal;
             Raycasts();
@@ -108,6 +112,17 @@ public class PlayerMovement : MonoBehaviour
         anim.SetBool("ropeClimbing", airState == AirState.ropeClimbingUp);
         anim.SetBool("ropeSlide", airState == AirState.ropeClimbingDown);
         anim.SetBool("working", airState == AirState.grounded && downPressed);
+
+        if(airState == AirState.grounded && math.abs(moveVal) > .2f && walkSoundTimer > .2)
+        {
+            audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
+            walkSoundTimer = 0f;
+        }
+        else
+        {
+            walkSoundTimer += Time.deltaTime;
+        }
+
         
         // Debug.Log(jumpPressed);
         // body.linearVelocity = new Vector2(Input.GetAxis("Horizontal")*30,body.linearVelocityY);
@@ -336,10 +351,12 @@ public class PlayerMovement : MonoBehaviour
 
         if (jumpBufferTimer > 0f && coyoteTimer > 0f)
         {
-            body.linearVelocityY = jumpStrength;
+            body.linearVelocityY = jumpStrength;    
             
             jumpBufferTimer = 0f;
             coyoteTimer = 0f;
+            audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
+            audioSource.PlayOneShot(walkingSounds[UnityEngine.Random.Range(0, walkingSounds.Length)]);
         }
 
         if(jumpWasPressed && !jumpPressed && body.linearVelocityY>0f)
@@ -395,7 +412,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Die()
     {
-        SceneManager.LoadScene("Test1", LoadSceneMode.Single);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name, LoadSceneMode.Single);
     }
 
 }

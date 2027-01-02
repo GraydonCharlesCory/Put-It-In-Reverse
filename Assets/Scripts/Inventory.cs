@@ -12,17 +12,19 @@ public class Inventory : MonoBehaviour
     private int deselectedShade = 0;
     private int selectedSlot = 0;
     private RectTransform canvasTransform;
+    private int lastWidth;
+    private int lastHeight;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
 
         canvasTransform = GetComponentInParent<RectTransform>();
-        transform.localPosition = new Vector3(0, canvasTransform.rect.height/2 - slotSize/2 - slotGap);
+        // transform.localPosition = new Vector3(0, canvasTransform.rect.height/2 - (slotSize/2) - slotGap);
+        transform.localPosition = new Vector3(0, (canvasTransform.rect.height/2) - 2* slotSize );
         float leftSide = -(slotSize + slotGap)*((transform.childCount-1)/2f);
         for (int i = 0; i < transform.childCount; i++)
         {
-            // Debug.Log(transform.GetChild(i).gameObject.name);
-            // slots.Add(transform.GetChild(i));
             transform.GetChild(i).transform.localPosition = new Vector3 (leftSide + ((slotSize + slotGap) * i), 0);
             transform.GetChild(i).gameObject.GetComponent<Image>().color = new Color(deselectedShade,deselectedShade,deselectedShade);
         }
@@ -34,7 +36,18 @@ public class Inventory : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        // if (Screen.width != lastWidth || Screen.height != lastHeight)
+        // {
+        //     lastWidth = Screen.width;
+        //     lastHeight = Screen.height;
+            
+        //     transform.localPosition = new Vector3(0, canvasTransform.rect.height/2 - slotSize/2 - slotGap);
+        //     float leftSide = -(slotSize + slotGap)*((transform.childCount-1)/2f);
+        //     for (int i = 0; i < transform.childCount; i++)
+        //     {
+        //         transform.GetChild(i).transform.localPosition = new Vector3 (leftSide + ((slotSize + slotGap) * i), 0);
+        //     }
+        // }
     }
 
     public Item GetSelectedItem()

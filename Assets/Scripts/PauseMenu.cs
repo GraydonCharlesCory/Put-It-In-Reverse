@@ -7,7 +7,7 @@ using UnityEngine.UI;
 public class PauseMenu : MonoBehaviour
 {
     public AudioMixer musicMixer;
-    bool paused = false;
+    bool paused;
     float targetY;
     float interpTime;
     public float interpMax;
@@ -24,7 +24,6 @@ public class PauseMenu : MonoBehaviour
         {
             if(slider.tag == "MusicVolume")
             {
-                Debug.Log(volume);
                 slider.value = volume;
             }
         }
@@ -36,15 +35,16 @@ public class PauseMenu : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(interpTime < interpMax)
+        if(transform.localPosition.y != targetY)
         {
             if(math.abs(transform.localPosition.y - targetY) < 1) transform.localPosition = new Vector3(0,targetY);
             transform.localPosition = new Vector3(0, math.lerp(transform.localPosition.y, targetY, interpTime/interpMax));
-            interpTime += Time.deltaTime;
+            interpTime += Time.unscaledDeltaTime;
             // Mathf.SmoothStep(0,1,)
         }
         
     }
+
 
     public void TriggerPause()
     {

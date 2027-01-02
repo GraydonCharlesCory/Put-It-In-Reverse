@@ -21,6 +21,7 @@ public class Snake : MonoBehaviour
     public float timeBetweenCharge;
     public float chargeGravityMultiplier;
     public float timeToEscapeNet;
+    public bool startPatrolling;
     private RaycastHit2D leftCenterRay;
     private RaycastHit2D bottomLeftRay;
     private RaycastHit2D bottomCenterRay;
@@ -40,6 +41,7 @@ public class Snake : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if(startPatrolling) ActivatePatrol();
         body = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
     }
